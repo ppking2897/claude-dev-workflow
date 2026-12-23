@@ -18,7 +18,17 @@ when_to_use: "設計討論收斂、要把功能規格落成 doc 時。觸發詞�
 
 下面流程中 `.claude/docs/{Feature}.md` 用 `{DOC_DIR}/{Feature}.md` 替換。
 
-> 詳細的 Skill 配置格式參考 verify-feature/SKILL.md 的 Step 0 範例。
+專案 `CLAUDE.md` 的寫法範例（`Doc dir` 就是 `{DOC_DIR}`；「共用基礎設施型別」給 Step 5 分類用，可以先不寫）：
+
+```markdown
+## Skill 配置
+
+- **Doc dir**: `.claude/docs/`
+
+### 共用基礎設施型別
+
+- `ApiResult`、`BaseViewModel`、`TokenManager`
+```
 
 ## 何時使用
 
